@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "188349107854",
+    "firebase_url": "https://pmobfb288-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmobfb288",
+    "storage_bucket": "pmobfb288.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188349107854:android:b2af05b20f5d8cbaeb43df",
+        "android_client_info": {
+          "package_name": "com.cindra.pmob288"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEdkKcLy5MGRy_DwV7ReKpwTdi4Y87cjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188349107854:android:9b75f13b39415edaeb43df",
+        "android_client_info": {
+          "package_name": "com.example.postcindra288"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEdkKcLy5MGRy_DwV7ReKpwTdi4Y87cjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
